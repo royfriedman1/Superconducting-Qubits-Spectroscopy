@@ -1,0 +1,12 @@
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Hardware config (may contain sensitive calibration data)
+config_arbel_200725.py
+quam_config/
+
+# OS
+.DS_Store
+Thumbs.db
